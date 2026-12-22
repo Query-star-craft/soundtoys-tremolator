@@ -62,3 +62,4 @@ Set Rate to Sync and save your own default with Depth around a third. New users 
 Soundtoys and Tremolator are trademarks of Soundtoys, Inc. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Plugin behavior can differ between versions.
 
 <!-- m:5d02e037ef -->
+
